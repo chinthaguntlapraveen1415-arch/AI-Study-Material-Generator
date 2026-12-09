@@ -1,0 +1,36 @@
+Introduction to Machine Learning - Lecture Notes
+
+1. What is Machine Learning?
+Machine Learning (ML) is a subfield of Artificial Intelligence (AI) that enables computers to learn patterns from data and improve performance on a task without being explicitly programmed with step-by-step rules. Instead of writing rigid if-else statements, developers feed historical data into a learning algorithm to produce a predictive model.
+
+2. Major Types of Machine Learning
+
+2.1 Supervised Learning
+Supervised learning trains a model using labeled data, meaning every training example includes both input features and the known target output.
+- Classification: Predicts discrete categories, such as classifying an email as "spam" or "not spam", or identifying whether a medical image shows a benign or malignant tumor.
+- Regression: Predicts continuous numerical values, such as forecasting house prices based on square footage and location.
+
+2.2 Unsupervised Learning
+Unsupervised learning discovers hidden structures in unlabeled data where no target answers are provided.
+- Clustering: Groups similar data points together, such as segmenting retail customers by purchasing behavior (for example, using K-Means clustering).
+- Dimensionality Reduction: Compresses high-dimensional datasets into fewer informative features while preserving key variance, such as Principal Component Analysis (PCA).
+
+2.3 Reinforcement Learning
+Reinforcement learning trains an agent to make sequential decisions by interacting with an environment. The agent receives rewards for desirable actions and penalties for undesirable actions, gradually learning an optimal policy that maximizes cumulative reward over time (for example, game-playing agents and robotic navigation).
+
+3. Model Generalization, Overfitting, and Underfitting
+The main goal of machine learning is generalization: performing accurately on unseen test data rather than memorizing training examples.
+- Overfitting occurs when a model is overly complex and memorizes noise or random fluctuations in the training set. An overfitted model achieves very high accuracy on training data but performs poorly on new data.
+- Underfitting occurs when a model is too simple to capture the underlying patterns in the data, causing poor accuracy on both training and test sets.
+- Regularization (such as L1 Lasso and L2 Ridge penalties) discourages overly large model weights and reduces overfitting.
+
+4. Data Splitting and Evaluation
+To evaluate generalization honestly, datasets are commonly split into three subsets:
+- Training Set (typically 70%): Used to fit model parameters.
+- Validation Set (typically 15%): Used to tune hyperparameters and compare model architectures.
+- Test Set (typically 15%): Held out until final evaluation to measure real-world performance.
+
+Common evaluation metrics depend on the task:
+- Accuracy measures overall correct predictions, though it can be misleading on imbalanced datasets.
+- Precision measures how many predicted positives are actually positive, while Recall measures how many actual positives were successfully detected.
+- Mean Squared Error (MSE) is widely used for regression tasks to measure average squared prediction errors.

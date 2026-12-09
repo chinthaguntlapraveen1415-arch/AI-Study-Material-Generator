@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables with secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Runtime generated files (keep directory placeholders)
+uploads/*
+!uploads/.gitkeep
+outputs/*
+!outputs/.gitkeep
